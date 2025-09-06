@@ -1,0 +1,13 @@
+body{
+    background: linear-gradient(blue, red);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+div{
+    background-color: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 10px 12px 12px rgba(0, 0, 0, 0.3);
+}
